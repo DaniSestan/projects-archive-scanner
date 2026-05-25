@@ -1,0 +1,3 @@
+# what information is required:
+# what output is easiest to parse
+# consider intellij project categorization; some folders/files are typically not necessary to scan; e.g., python projects can exclude venv for the purpose of secret scanning, unless the default config is specified what else
