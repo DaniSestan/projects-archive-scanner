@@ -4,11 +4,7 @@
 >
 > This template includes writing instructions and boilerplate text that you can customize, use as-is, or completely replace with your own text. This text is indicated in {curly brackets}. Make sure you replace the placeholders with your own text.
 
-## {Project} logo and badges
-
-{This section is optional. Embed an image of the project logo and include links to relevant badges in the README.}
-
-## {Project Name}
+## Projects Archive Scanner
 
 {Include the project URL and project owner name underneath the project name if applicable.}
 
@@ -25,7 +21,11 @@
 
 ### What kind of software is this?
 
-[...]
+This project stores config files used to scan for sensitive information in any set of code repositories. 
+
+Code scanning is available through GitHub's platform, however the features are limited, [not effective](https://trufflesecurity.com/blog/anyone-can-access-deleted-and-private-repo-data-github) to perform a full scan, and based on the account subscription. 
+
+Instead, one option is to implement a custom process using an open-source secrets scanner. 
 
 __________________
 
@@ -38,19 +38,17 @@ __________________
 
 ### Project overview
 
-Language(s):
+Language(s): Bash
 
-Framework(s):
+Framework(s): N/A
 
-Style guide(s):
-
-[...]
+Style guide(s): N/A
 
 ## Project setup
 
 ### Pre-requisites
 
-Before using {Project name}, install necessary pkgs:
+Before using Projects Archive Scanner, install necessary pkgs:
 
 * [PKG_NAME](https://www.python.org/downloads/)
 * [...]
@@ -63,35 +61,23 @@ However, to commit any changes the .gitignore file must include any files that c
 
 If the Markdown Changelog Generator is used, it needs to include  'changelog_generator.toml' because it lists your GitHub repo's PAT (Personal Access Token). 
 
-#### Install {Project Name}
+#### Install Projects Archive Scanner
 
-1. {Write the step here.}
+N/A
 
-   {Explanatory text here}
+#### Configure Projects Archive Scanner
 
-   {Optional: Include a code sample or screenshot that helps your users complete this step}
+1. .env
 
-2. {Write the step here.}
+2. Scanner config files:
 
-   a. {Substep 1}
+#### Run Projects Archive Scanner
 
-   b. {Substep 2}
+1. A GitHub project workflow references the appropriate config file based on the project(s) specified
 
-#### Configure {Project Name}
+#### Troubleshoot Projects Archive Scanner
 
-1. {Write the step here.}
-2. {Write the step here.}
-
-#### Run {Project Name}
-
-1. {Write the step here.}
-2. {Write the step here.}
-
-#### Troubleshoot {Project Name}
-
-1. {Write the step here.}
-2. {Write the step here.}
-
+1. N/A ATT
 <table>
   <tr>
    <td>
@@ -126,12 +112,6 @@ If the Markdown Changelog Generator is used, it needs to include  'changelog_gen
    </td>
   </tr>
 </table>
-
-Other troubleshooting support:
-
-* {Link to FAQs}
-* {Link to runbooks}
-* {Link to other relevant support information}
 
 ### Recommendations
 
@@ -195,4 +175,4 @@ Maintaining a CHANGELOG file is always recommended for a quick overview of how t
 
 ## Terms of use
 
-{Project Name} is licensed under [MIT](https://commons.wikimedia.org/wiki/Template:X11)
+Projects Archive Scanner is licensed under [MIT](https://commons.wikimedia.org/wiki/Template:X11)
