@@ -1,0 +1,15 @@
+sources:
+  - connection:
+      "@type": type.googleapis.com/sources.Git
+      basicAuth:
+        username: danisestan
+        password: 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
+      repositories:
+        - https://github.com/DaniSestan/websauce
+      includePathsFile: /home/me/dev/include.txt
+      excludePathsFile: /home/me/dev/exclude.txt
+      skipBinaries: true
+    name: Git
+    scanPeriod: 12h
+    type: SOURCE_TYPE_GIT
+    verify: true

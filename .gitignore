@@ -1,7 +1,7 @@
-tmp/
+#tmp/
 
 # Credentials scanner
-credentials_scanner/
+#credentials_scanner/
 
 # Credentials files
 .changelog_generator.toml

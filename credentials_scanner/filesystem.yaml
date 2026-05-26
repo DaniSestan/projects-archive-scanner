@@ -1,0 +1,12 @@
+sources:
+  - connection:
+      "@type": type.googleapis.com/sources.Filesystem
+      paths:
+        - .
+      #includePathsFile: /home/me/dev/include.txt
+      excludePathsFile: /home/dani/Work/Work-Projects/projects-archive-scanner/credentials_scanner/exclude.txt
+      maxSymlinkDepth: 0
+    name: Filesystem
+    #scanPeriod: 12h
+    type: SOURCE_TYPE_FILESYSTEM
+    verify: true
